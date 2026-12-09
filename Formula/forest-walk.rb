@@ -11,7 +11,7 @@ class ForestWalk < Formula
     libexec.install "forest_walk.py"
     (bin/"forest-walk").write <<~SH
       #!/bin/bash
-      exec "#{Formula["python@3.15"].opt_bin}/python3.15" "#{libexec}/forest_walk.py" "$@"
+      exec "#{formula_opt_bin("python@3.15")}/python3.15" "#{libexec}/forest_walk.py" "$@"
     SH
   end
 
