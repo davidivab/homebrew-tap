@@ -1,8 +1,8 @@
 class ForestWalk < Formula
   desc "Pseudo-3D forest walk for the terminal, with Herdr agent balloons"
   homepage "https://github.com/davidivab/forest-walk"
-  url "https://github.com/davidivab/forest-walk/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "84a1cd257c75a4c91ea1afda245b06e6d225d3e2c245d810ea01d4d3d2a5f8ab"
+  url "https://github.com/davidivab/forest-walk/archive/refs/tags/v0.3.0.tar.gz"
+  sha256 "0c6e0e1558ac1837155d3be0e9ab1e2b748f931f5fad3168abb6c1575eba41b1"
   license "MIT"
 
   depends_on "python@3.15"
