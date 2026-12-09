@@ -17,6 +17,7 @@ class ForestWalk < Formula
 
   test do
     assert_match "pseudo-3D walk", shell_output("#{bin}/forest-walk --help")
+    assert_match version.to_s, shell_output("#{bin}/forest-walk --version")
     assert_match "unknown option", shell_output("#{bin}/forest-walk --nope 2>&1", 1)
   end
 end
